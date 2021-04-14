@@ -1,1 +1,1 @@
-All Wiki content has been moved to https://www.chisel-lang.org/chisel3. Please also see chisel-lang.org for related projects and the Community page.
+All Wiki content has been moved to https://www.chisel-lang.org/chisel3. Please also see https://chisel-lang.org for related projects and the Community page.
